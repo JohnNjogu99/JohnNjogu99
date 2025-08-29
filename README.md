@@ -179,7 +179,7 @@
 ### 🤝 Connect
 - 🌍 Location: YOUR_LOCATION  
 <!--- 🌐 Portfolio: <a href="https://YOUR_WEBSITE/">YOUR_WEBSITE</a>  -->
-- 💼 LinkedIn: <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/john-n-3a8b0016b?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwYqMntBvSk2vSPbubi0urQ%3D%3D/">@YOUR_LINKEDIN</a>  
+- 💼 LinkedIn: <a href="https://www.linkedin.com/in/https://www.linkedin.com/linkedin.com/in/john-n-3a8b0016b/">@YOUR_LINKEDIN</a>  
 <!-- 🐦 Twitter/X: <a href="https://twitter.com/YOUR_TWITTER">@YOUR_TWITTER</a> -->
 - 📬 Email: <a href="mailto:YOUR_EMAIL">JohnNjogu99@gmail.com</a>  
 
